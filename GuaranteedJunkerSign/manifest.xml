@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>guaranteed_junker_sign</ID>
+  <Name>废旧机器灯牌必出 / Guaranteed Junker Sign</Name>
+  <Author>[♡凉宫千奈♡]花咲川三年生弦巻こころ</Author>
+  <ModVersion>1.1.1</ModVersion>
+  <Description>支持在官方「模组配置」界面自由调整废料客霓虹灯牌的强度：默认 45% 起步、每日未出 +20% 保底（45→65→85→100%，出现后重置回 45%），也支持切换为 100% 必出、45% +15%、75% +25%、自定义或保持游戏原版。v1.1.1 新增「废料灯牌优先占位」（默认开启）：先于枪械许可证、拾荒代币、黑灯与其他灯牌判定，避免名额被抢光导致显示 100% 却不来。适配游戏 1.0.1.5，零额外权限，可随时安全卸载。</Description>
+  <GameVersions>
+    <Version>1.0.1</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>GuaranteedJunkerSign.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Manifest>

@@ -1,0 +1,14 @@
+# Build outputs
+bin/
+obj/
+*.user
+.vs/
+
+# Compiled binaries & release archives (do not commit game DLLs)
+*.dll
+*.pdb
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db

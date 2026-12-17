@@ -1,0 +1,27 @@
+# Probably Stolen Mods / 《深空当铺：可能是偷的》模组源码仓库
+
+作者：`[♡凉宫千奈♡]花咲川三年生弦巻こころ`
+
+本仓库用于存放《深空当铺：可能是偷的》（Probably Stolen, Steam AppID `4348910`）自制模组的源码、本地化文件与工作区规则（[`GEMINI.md`](./GEMINI.md)）。
+
+## 模组列表
+
+- **[`GuaranteedJunkerSign/`](./GuaranteedJunkerSign/)** — **废旧机器灯牌必出 / Guaranteed Junker Sign**（Steam 创意工坊 ID：`3854786876`）
+  - 支持在官方「模组配置」界面自由调整废料客霓虹灯牌的强度与保底曲线（默认 `45% +20%/day (Pity)`，也支持 `100%` 必出、自定义及游戏原版）。
+  - 支持「废料灯牌优先占位」，避免武器许可证、拾荒代币、黑灯或其他灯牌抢光随机顾客名额。
+
+## 本地编译
+
+通过 `-p:GameDir=...` 或 `-p:ManagedDir=...` 指定游戏目录即可编译：
+
+```bash
+dotnet build GuaranteedJunkerSign/GuaranteedJunkerSign.csproj -c Release -p:GameDir="C:\Path\To\Probably Stolen"
+```
+
+---
+
+【反馈与联系】
+如无法在 Steam 评论区留言，可在 B站 搜索并私信/留言联系作者：Laffey144
+
+[Contact / Feedback]
+If Steam comments are unavailable in your region, you can reach the author on Bilibili: Laffey144

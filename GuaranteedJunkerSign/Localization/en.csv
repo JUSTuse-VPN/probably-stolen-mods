@@ -1,0 +1,9 @@
+# English localization for Guaranteed Junker Sign
+cfg_mode_label,Strength Preset
+cfg_mode_tooltip,"Choose the Junker Neon Sign attraction probability mode (applies immediately, no restart needed):\n- 45% +20%/day (Pity) [Default]: Starts at 45%, gains +20% per missed day (45 -> 65 -> 85 -> 100%), resets to 45% on visit.\n- 100% (Guaranteed): Always 100% when normal customer slots remain.\n- 45% +15%/day (Mild): Starts at 45%, gains +15% per missed day (45 -> 60 -> 75 -> 90 -> 100%).\n- 75% +25%/day (Strong): Starts at 75%, guaranteed 100% the next day if missed.\n- Custom: Uses the Custom Base Chance and Custom Missed-Day Bonus fields below.\n- Game Default (Vanilla): Does not change the chance (game 1.0.1.5: 45 -> 67 -> 90 -> 100%)."
+cfg_custom_base_label,Custom Base Chance (%)
+cfg_custom_base_tooltip,"Only used when Strength Preset is set to Custom. Enter an integer from 0 to 100 (vanilla Junker Neon Sign base chance is 45)."
+cfg_custom_bonus_label,Custom Missed-Day Bonus (%)
+cfg_custom_bonus_tooltip,"Only used when Strength Preset is set to Custom. Added for each day the sign is in the Display Case without the merchant visiting (0-100, capped at 100%), resetting to base chance once they visit. Set to 0 to disable pity."
+cfg_priority_label,Roll Junker Sign First
+cfg_priority_tooltip,"Rolls the Junker Neon Sign before every other Display Case attraction (gun permits, scav tokens, black lamps, other signs) so they cannot use up all random-customer slots first. Recommended ON. The merchant still needs at least 1 random-customer slot, and customers are generated when the shutter opens, so a sign placed after opening takes effect the next day."
