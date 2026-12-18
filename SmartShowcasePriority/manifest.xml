@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>smart_showcase_priority</ID>
+  <Name>展示柜招揽优化 / Smart Showcase Priority</Name>
+  <Author>[♡凉宫千奈♡]花咲川三年生弦巻こころ</Author>
+  <ModVersion>1.0.0</ModVersion>
+  <Description>优化展示柜灯牌与证书的顾客招揽判定：默认将所有 100% 必出/满保底项（含多级枪械许可证、鉴定证书、废料客灯牌及第三方模组证书）自动置顶先占名额，并支持按概率降序、每日随机轮换或原版顺序；同时修复重复顾客或被拦截顾客“人没来却白扣名额”的原版漏洞，另可选开启“100% 项突破随机顾客上限”。零额外权限，可随时安全卸载。</Description>
+  <GameVersions>
+    <Version>1.0.1</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>SmartShowcasePriority.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Manifest>

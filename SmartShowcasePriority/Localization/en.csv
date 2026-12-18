@@ -1,0 +1,7 @@
+# English localization for Smart Showcase Priority
+cfg_sort_mode_label,Attraction Priority Order
+cfg_sort_mode_tooltip,"Controls the roll order of Display Case signs, permits, and certificates (applies immediately and updates the Clientele UI):\n- 100% First (Recommended) [Default]: Moves all 100% entries (vanilla pity and modded certificates) to the top while keeping the relative order of everything else.\n- Highest Chance First: Sorts entries from highest chance to lowest (ties keep original order).\n- Daily Random Order: Deterministically shuffles the order once per day so lower-priority signs and modded certificates get fair turns.\n- Vanilla Order: Keeps the original order and only applies the options below."
+cfg_prevent_wasted_label,Prevent Wasted Customer Slots
+cfg_prevent_wasted_tooltip,"Recommended ON. In vanilla, a rolled display-case customer always consumes a random-customer slot even if AddClient blocks them or a duplicate client with the same ID is already queued (and later removed by ClientGenCheck). When enabled, blocked or duplicate rolls do not waste a slot and the queue continues to the next attraction."
+cfg_bypass_limit_label,Let 100% Entries Bypass Slot Limit
+cfg_bypass_limit_tooltip,"Default OFF (preserves vanilla slot balance). When ON, as long as random-customer slots >= 1, all 100% display-case attractions will visit even if they exceed the normal customer slot cap, without spawning extra filler customers."
