@@ -1,7 +1,21 @@
 # Simplified Chinese localization for Smart Showcase Priority
-cfg_sort_mode_label,招揽排序策略
-cfg_sort_mode_tooltip,"决定展示柜灯牌与证书的判定先后顺序（点击应用后立即生效，顾客群体面板实时同步）：\n- 100% First (Recommended)（默认）：所有到达 100% 的项（含原版满保底与第三方模组证书）自动置顶先判定，其余保持原顺序。\n- Highest Chance First：按概率从高到低判定（同概率保持原顺序）。\n- Daily Random Order：每天按当天日期确定性洗牌，所有灯牌/证书公平轮流，不会让末尾项永远吃灰。\n- Vanilla Order：保持原版判定顺序，仅使用下方防浪费名额或突破上限功能。"
+cfg_sort_mode_label,同优先度内排序策略
+cfg_sort_mode_tooltip,"决定同一优先度档位内的灯牌与证书如何排序（点击应用后立即生效，顾客群体面板实时同步）：\n- 100% First (Recommended)（默认）：同档内到达 100% 的项（含原版满保底与第三方模组证书）自动置顶先判定，其余保持原顺序。\n- Highest Chance First：同档内按概率从高到低判定（同概率保持原顺序）。\n- Daily Random Order：同档内每天按当天日期确定性洗牌，所有灯牌/证书公平轮流。\n- Vanilla Order：同档内保持原版顺序。"
 cfg_prevent_wasted_label,修复空占名额漏洞
 cfg_prevent_wasted_tooltip,"推荐开启。原版在摇中顾客后会无条件扣除 1 个随机顾客名额，即使该顾客随后被拦截未入队、或因当天队列已有同 ID 顾客而被去重删掉。开启后此类无效触发不再消耗名额，自动顺延给下一个招揽项。"
 cfg_bypass_limit_label,100% 必出项突破名额上限
 cfg_bypass_limit_tooltip,"默认关闭（保持原版名额平衡）。开启后，只要当天随机顾客名额 ≥ 1，所有到达 100% 的展示柜招揽项即使超出随机顾客上限也会全部到访，不会互相挤掉（且不会额外多刷普通路人）。"
+cfg_prio_item_tooltip,"设置该招揽项的优先度（1 最高 ~ 5 最低，默认 3）。数字越小越先判定；同优先度内再按上方排序策略决定先后。\n小技巧：像「重型枪械灯牌（25%）」这种不带保底的低概率灯牌，调到 1 - Highest 后每天最先摇号——未摇中时不占名额，完全不影响后面的 100% 许可证与废料客。"
+cfg_prio_sign_firearm_heavy,重型枪械灯牌 (25%)
+cfg_prio_sign_firearm,枪械灯牌 (40%)
+cfg_prio_sign_ruined_machine,废料客霓虹灯牌
+cfg_prio_appraisal_cert,鉴定证书
+cfg_prio_gun_permits,武器许可证 (1~3级)
+cfg_prio_black_lamp,暗灯 (黑灯)
+cfg_prio_scav_token,拾荒代币
+cfg_prio_sign_material,材料灯牌 (75%)
+cfg_prio_sign_water,供水灯牌 (75%)
+cfg_prio_sign_food,食品灯牌 (75%)
+cfg_prio_sign_medical,医疗灯牌 (75%)
+cfg_prio_sign_household,日用品灯牌 (75%)
+cfg_prio_modded,第三方模组灯牌 / 证书
