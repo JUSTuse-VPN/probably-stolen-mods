@@ -7,7 +7,7 @@
     <Optimize>true</Optimize>
     <DebugType>none</DebugType>
     <ManagedDir Condition="'$(ManagedDir)' == '' and '$(GameDir)' != ''">$(GameDir)\Probably Stolen_Data\Managed</ManagedDir>
-    <ManagedDir Condition="'$(ManagedDir)' == ''">/home/antigravity/work/refs_1015</ManagedDir>
+    <ManagedDir Condition="'$(ManagedDir)' == ''">/home/antigravity/work/refs_1022</ManagedDir>
   </PropertyGroup>
 
   <ItemGroup>
