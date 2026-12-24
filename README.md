@@ -6,11 +6,10 @@
 
 ## 模组列表
 
-- **[`GuaranteedJunkerSign/`](./GuaranteedJunkerSign/)** — **废旧机器灯牌必出 / Guaranteed Junker Sign**（`v1.1.2`，适配 `1.*` / `1.0.2.2`，Steam 创意工坊 ID：`3854786876`）
-  - 支持在官方「模组配置」界面自由调整废料客霓虹灯牌的强度与保底曲线（默认 `45% +20%/day (Pity)`，也支持 `100%` 必出、自定义及游戏原版）。
-  - 支持「废料灯牌优先占位」，避免武器许可证、拾荒代币、黑灯或其他灯牌抢光随机顾客名额。
-- **[`SmartShowcasePriority/`](./SmartShowcasePriority/)** — **展示柜招揽优化 / Smart Showcase Priority**（`v1.1.1`，适配 `1.*` / `1.0.2.2`）
-  - 支持在官方「模组配置」中为全部 12 类原版灯牌/许可证/证书 + 第三方模组证书独立设定 1~5 档优先度（如把 25% 重型枪械灯牌调至 1 档最高），同档内支持 `100% 优先` / 概率降序 / 每日确定性随机轮换 / 原版顺序，顾客群体面板 UI 实时同步。
+- **[`GuaranteedJunkerSign/`](./GuaranteedJunkerSign/)** — **废料灯牌可调 & 展示柜招揽优化 / Junker Sign & Smart Showcase Priority**（`v2.0.0`，适配 `1.*` / 已验证 `1.0.2.2`，Steam 创意工坊 ID：`3854786876`）
+  - **二合一整合版**（原《废旧机器灯牌必出》与《展示柜招揽优化》已合并为同一模组）。
+  - 废料客霓虹灯牌概率与保底可调（默认 `45% +20%/day (Pity)`，也支持 `100%` 必出、自定义及游戏原版）。
+  - 支持在官方「模组配置」中为全部 12 类原版灯牌/许可证/证书 + 第三方模组证书独立设定 `1~5` 档优先度（默认废料客 `2 - High`，其余 `3 - Normal`），同档内支持 `100% 优先` / 概率降序 / 每日确定性随机轮换 / 原版顺序，顾客群体面板 UI 实时同步。
   - 默认修复重复顾客或被拦截顾客“人没来却白扣名额”的原版漏洞，并提供可选的「100% 必出项突破名额上限」开关。
 
 ## 本地编译
@@ -19,7 +18,6 @@
 
 ```bash
 dotnet build GuaranteedJunkerSign/GuaranteedJunkerSign.csproj -c Release -p:GameDir="C:\Path\To\Probably Stolen"
-dotnet build SmartShowcasePriority/SmartShowcasePriority.csproj -c Release -p:GameDir="C:\Path\To\Probably Stolen"
 ```
 
 ---

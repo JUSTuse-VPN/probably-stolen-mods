@@ -1,9 +1,27 @@
-# English localization for Guaranteed Junker Sign
-cfg_mode_label,Strength Preset
-cfg_mode_tooltip,"Choose the Junker Neon Sign attraction probability mode (applies immediately, no restart needed):\n- 45% +20%/day (Pity) [Default]: Starts at 45%, gains +20% per missed day (45 -> 65 -> 85 -> 100%), resets to 45% on visit.\n- 100% (Guaranteed): Always 100% when normal customer slots remain.\n- 45% +15%/day (Mild): Starts at 45%, gains +15% per missed day (45 -> 60 -> 75 -> 90 -> 100%).\n- 75% +25%/day (Strong): Starts at 75%, guaranteed 100% the next day if missed.\n- Custom: Uses the Custom Base Chance and Custom Missed-Day Bonus fields below.\n- Game Default (Vanilla): Does not change the chance (game 1.0.1.5: 45 -> 67 -> 90 -> 100%)."
+# English localization for Guaranteed Junker Sign & Smart Showcase Priority (v2.0.0)
+cfg_mode_label,Junker Sign Strength Preset
+cfg_mode_tooltip,"Choose the Junker Neon Sign attraction probability mode (applies immediately, no restart needed):\n- 45% +20%/day (Pity) [Default]: Starts at 45%, gains +20% per missed day (45 -> 65 -> 85 -> 100%), resets to 45% on visit.\n- 100% (Guaranteed): Always 100% when normal customer slots remain.\n- 45% +15%/day (Mild): Starts at 45%, gains +15% per missed day (45 -> 60 -> 75 -> 90 -> 100%).\n- 75% +25%/day (Strong): Starts at 75%, guaranteed 100% the next day if missed.\n- Custom: Uses the Custom Base Chance and Custom Missed-Day Bonus fields below.\n- Game Default (Vanilla): Does not change the chance (vanilla pity: 45 -> 67 -> 90 -> 100%)."
 cfg_custom_base_label,Custom Base Chance (%)
-cfg_custom_base_tooltip,"Only used when Strength Preset is set to Custom. Enter an integer from 0 to 100 (vanilla Junker Neon Sign base chance is 45)."
+cfg_custom_base_tooltip,"Only used when Junker Sign Strength Preset is set to Custom. Enter an integer from 0 to 100 (vanilla Junker Neon Sign base chance is 45)."
 cfg_custom_bonus_label,Custom Missed-Day Bonus (%)
-cfg_custom_bonus_tooltip,"Only used when Strength Preset is set to Custom. Added for each day the sign is in the Display Case without the merchant visiting (0-100, capped at 100%), resetting to base chance once they visit. Set to 0 to disable pity."
-cfg_priority_label,Roll Junker Sign First
-cfg_priority_tooltip,"Rolls the Junker Neon Sign before every other Display Case attraction (gun permits, scav tokens, black lamps, other signs) so they cannot use up all random-customer slots first. Recommended ON. The merchant still needs at least 1 random-customer slot, and customers are generated when the shutter opens, so a sign placed after opening takes effect the next day."
+cfg_custom_bonus_tooltip,"Only used when Junker Sign Strength Preset is set to Custom. Added for each day the sign is in the Display Case without the merchant visiting (0-100, capped at 100%), resetting to base chance once they visit. Set to 0 to disable pity."
+cfg_sort_mode_label,Within-Tier Sort Strategy
+cfg_sort_mode_tooltip,"Controls how attractions within the same Custom Priority tier are ordered (applies immediately and updates the Clientele UI):\n- 100% First (Recommended) [Default]: Moves all 100% entries (vanilla pity and modded certificates) to the top of their tier while keeping the relative order of everything else.\n- Highest Chance First: Sorts entries from highest chance to lowest within each tier (ties keep original order).\n- Daily Random Order: Deterministically shuffles entries within each tier once per day so lower-priority signs and modded certificates get fair turns.\n- Vanilla Order: Keeps the original order within each tier."
+cfg_prevent_wasted_label,Prevent Wasted Customer Slots
+cfg_prevent_wasted_tooltip,"Recommended ON. In vanilla, a rolled display-case customer always consumes a random-customer slot even if AddClient blocks them or a duplicate client with the same ID is already queued (and later removed by ClientGenCheck). When enabled, blocked or duplicate rolls do not waste a slot and the queue continues to the next attraction."
+cfg_bypass_limit_label,Let 100% Entries Bypass Slot Limit
+cfg_bypass_limit_tooltip,"Default OFF (preserves vanilla slot balance). When ON, as long as random-customer slots >= 1, all 100% display-case attractions will visit even if they exceed the normal customer slot cap, without spawning extra filler customers."
+cfg_prio_item_tooltip,"Sets this attraction's priority tier from 1 (Highest) to 5 (Lowest). Lower numbers always roll first; items in the same tier follow the sort strategy above.\nDefault: Junker Neon Sign is 2 - High, all others are 3 - Normal. Tip: raising a low-chance sign like Heavy Firearm Sign (25%) to 1 lets it roll first every day without wasting a slot when it misses."
+cfg_prio_sign_ruined_machine,Junker Neon Sign
+cfg_prio_sign_firearm_heavy,Heavy Firearm Sign (25%)
+cfg_prio_sign_firearm,Firearm Sign (40%)
+cfg_prio_appraisal_cert,Appraisal Certificate
+cfg_prio_gun_permits,Gun Permits (Tier 1-3)
+cfg_prio_black_lamp,Black Lamp
+cfg_prio_scav_token,Scavenger Token
+cfg_prio_sign_material,Material Sign (75%)
+cfg_prio_sign_water,Water Sign (75%)
+cfg_prio_sign_food,Food Sign (75%)
+cfg_prio_sign_medical,Medical Sign (75%)
+cfg_prio_sign_household,Household Sign (75%)
+cfg_prio_modded,Modded Signs & Certificates

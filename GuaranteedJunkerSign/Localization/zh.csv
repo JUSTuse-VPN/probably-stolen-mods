@@ -1,9 +1,27 @@
-# Simplified Chinese localization for Guaranteed Junker Sign
-cfg_mode_label,强度预设
-cfg_mode_tooltip,"选择废料客霓虹灯牌的来客概率模式（点击应用后立即生效，无需重启）：\n- 45% +20%/day (Pity)（默认）：45% 起步，每未出现一天 +20%（45→65→85→100%），出现后重置回 45%。\n- 100% (Guaranteed)：名额有剩余时 100% 必出。\n- 45% +15%/day (Mild)：45% 起步，每未出现一天 +15%（45→60→75→90→100%）。\n- 75% +25%/day (Strong)：75% 起步（同常规灯牌），未出则次日 100% 必出。\n- Custom：使用下方自定义基础概率与未出递增数值。\n- Game Default (Vanilla)：不修改概率，使用游戏原版（1.0.1.5：45→67→90→100%）。"
+# Simplified Chinese localization for Guaranteed Junker Sign & Smart Showcase Priority (v2.0.0)
+cfg_mode_label,废料灯牌强度预设
+cfg_mode_tooltip,"选择废料客霓虹灯牌的来客概率模式（点击应用后立即生效，无需重启）：\n- 45% +20%/day (Pity)（默认）：45% 起步，每未出现一天 +20%（45→65→85→100%），出现后重置回 45%。\n- 100% (Guaranteed)：名额有剩余时 100% 必出。\n- 45% +15%/day (Mild)：45% 起步，每未出现一天 +15%（45→60→75→90→100%）。\n- 75% +25%/day (Strong)：75% 起步（同常规灯牌），未出则次日 100% 必出。\n- Custom：使用下方自定义基础概率与未出递增数值。\n- Game Default (Vanilla)：不修改概率，使用游戏原版保底（45→67→90→100%）。"
 cfg_custom_base_label,自定义基础概率 (%)
 cfg_custom_base_tooltip,"仅当上方强度预设选为 Custom 时生效。输入 0~100 的整数（原版废料客灯牌基础概率为 45）。"
 cfg_custom_bonus_label,自定义未出每日递增 (%)
 cfg_custom_bonus_tooltip,"仅当上方强度预设选为 Custom 时生效。展示柜摆了灯牌但当天商人未出现时，次日增加的概率百分点（0~100，最高叠到 100%）；商人出现后自动重置回基础概率。填 0 表示关闭保底。"
-cfg_priority_label,废料灯牌优先占位
-cfg_priority_tooltip,"开启后，废料客灯牌会排在展示柜所有吸引项（枪械许可证、拾荒代币、黑灯、其他灯牌）之前判定，避免随机顾客名额被它们先占满而导致显示 100% 却不来。推荐开启。注意：仍需至少 1 个随机顾客名额；顾客在开门（拉起卷帘）时生成，开门后再摆灯牌要到第二天才生效。"
+cfg_sort_mode_label,同优先度内排序策略
+cfg_sort_mode_tooltip,"决定同一优先度档位内的灯牌与证书如何排序（点击应用后立即生效，顾客群体面板实时同步）：\n- 100% First (Recommended)（默认）：同档内到达 100% 的项（含原版满保底与第三方模组证书）自动置顶先判定，其余保持原顺序。\n- Highest Chance First：同档内按概率从高到低判定（同概率保持原顺序）。\n- Daily Random Order：同档内每天按当天日期确定性洗牌，所有灯牌/证书公平轮流。\n- Vanilla Order：同档内保持原版顺序。"
+cfg_prevent_wasted_label,修复空占名额漏洞
+cfg_prevent_wasted_tooltip,"推荐开启。原版在摇中顾客后会无条件扣除 1 个随机顾客名额，即使该顾客随后被拦截未入队、或因当天队列已有同 ID 顾客而被去重删掉。开启后此类无效触发不再消耗名额，自动顺延给下一个招揽项。"
+cfg_bypass_limit_label,100% 必出项突破名额上限
+cfg_bypass_limit_tooltip,"默认关闭（保持原版名额平衡）。开启后，只要当天随机顾客名额 ≥ 1，所有到达 100% 的展示柜招揽项即使超出随机顾客上限也会全部到访，不会互相挤掉（且不会额外多刷普通路人）。"
+cfg_prio_item_tooltip,"设置该招揽项的优先度（1 最高 ~ 5 最低；默认废料客霓虹灯牌为 2 - High，其余为 3 - Normal）。数字越小越先判定；同优先度内再按上方排序策略决定先后。\n小技巧：像「重型枪械灯牌（25%）」这种不带保底的低概率灯牌，调到 1 - Highest 后每天最先摇号——未摇中时不占名额，完全不影响后面的 100% 许可证与废料客。"
+cfg_prio_sign_ruined_machine,废料客霓虹灯牌
+cfg_prio_sign_firearm_heavy,重型枪械灯牌 (25%)
+cfg_prio_sign_firearm,枪械灯牌 (40%)
+cfg_prio_appraisal_cert,鉴定证书
+cfg_prio_gun_permits,武器许可证 (1~3级)
+cfg_prio_black_lamp,暗灯 (黑灯)
+cfg_prio_scav_token,拾荒代币
+cfg_prio_sign_material,材料灯牌 (75%)
+cfg_prio_sign_water,供水灯牌 (75%)
+cfg_prio_sign_food,食品灯牌 (75%)
+cfg_prio_sign_medical,医疗灯牌 (75%)
+cfg_prio_sign_household,日用品灯牌 (75%)
+cfg_prio_modded,第三方模组灯牌 / 证书
